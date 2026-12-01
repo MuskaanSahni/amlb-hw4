@@ -1,0 +1,13 @@
+# the four supplied files; graders already have them, and the brief allows only
+# external.parquet plus the two tables as data in this repository
+data/
+
+# scratch: the EDGAR download cache, staged frames and tuning logs
+work/
+
+# the saved GitHub pages the course files arrived in
+*.csv.html
+
+__pycache__/
+*.pyc
+moodle_upload/
