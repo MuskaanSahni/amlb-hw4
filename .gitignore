@@ -11,3 +11,9 @@ work/
 __pycache__/
 *.pyc
 moodle_upload/
+
+# course-provided files: not mine to redistribute
+HW4_handout.md
+README-12.md
+SUBMISSION-2.md
+check_tables.py

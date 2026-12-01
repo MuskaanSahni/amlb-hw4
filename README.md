@@ -11,7 +11,7 @@ is fixed, and two runs agree exactly.
 
 ```
 python make_vectors.py
-python check_tables.py stocks.csv managers.csv
+python check_tables.py stocks.csv managers.csv   # the checker supplied with the brief
 ```
 
 ## Files
